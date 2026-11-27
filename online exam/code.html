@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>online exam</title>
+</head>
+<body bgcolor="lavender">
+<h1><center>ONLINE EXAM</h1></center>
+<form name="exam" onsubmit="return Submit()" method="get">
+<label>Username:</label>
+<input type="text" name="name">
+<br><br>
+<label>Registration Number:</label>
+<input type="number" name="regno">
+<br><br>
+<label>Date:</label>
+<input type="date" name="date">
+<br><br>
+<center>
+<h3>QUESTIONS</h3>
+<h4>Attend all the questions</h4>
+</center>
+
+1.Which is the programming language?
+<br><br>
+<input type="radio" name="q1" value="A">
+HTML<br>
+<input type="radio" name="q1" value="B">
+Python<br>
+<input type="radio" name="q1" value="C">
+CSS<br>
+<input type="radio" name="q1" value="D">
+XML
+<br><br>
+
+2.What does HTML stands for?
+<br><br>
+<input type="radio" name="q2" value="A">
+Hyper Text Markup Language<br>
+<input type="radio" name="q2" value="B">
+Simple Markup Language<br>
+<input type="radio" name="q2" value="C">
+High Text Machine Language
+<br><br>
+
+3.How many headings tags are available in HTML?
+<br><br>
+<input type="radio" name="q3" value="A">
+6<br>
+<input type="radio" name="q3" value="B">
+4<br>
+<input type="radio" name="q3" value="C">
+3
+<br><br>
+
+4.What is the difference between opening and closing tags?
+<br><br>
+<input type="radio" name="q4" value="A">
+Both have slash<br>
+<input type="radio" name="q4" value="B">
+closing tags have a slash<br>
+<input type="radio" name="q4" value="C">
+There is no difference
+<br><br>
+
+5.Which tag is used to create a hyperlink?
+<br><br>
+<input type="radio" name="q5" value="A">
+&lt;a&gt;<br>
+<input type="radio" name="q5" value="B">
+&lt;p&gt;<br>
+<input type="radio" name="q5" value="C">
+&lt;h1&gt;
+<br><br>
+
+6.Which tag is used to insert an image?
+<br><br>
+<input type="radio" name="q6" value="A">
+&lt;img&gt;<br>
+<input type="radio" name="q6" value="B">
+&lt;table&gt;<br>
+<input type="radio" name="q6" value="C">
+&lt;body&gt;
+<br><br>
+
+<input type="Submit" value="finish">
+<input type="Reset" value="reset">
+</form>
+
+<script>
+function Submit()
+{
+if(document.exam.name.value==""||document.exam.name.value==null)
+{
+alert("Name can't be blank");
+return false;
+}
+if(document.exam.regno.value==""||document.exam.regno.value==null)
+{
+alert("Enter register number");
+return false;
+}
+var m=0;
+if(document.exam.q1.value=="A")
+m=m+1;
+if(document.exam.q2.value=="A")
+m=m+1;
+if(document.exam.q3.value=="A")
+m=m+1;
+if(document.exam.q4.value=="B")
+m=m+1;
+if(document.exam.q5.value=="A")
+m=m+1;
+if(document.exam.q6.value=="A")
+m=m+1;
+alert("Thank you for attending the exam.your score is " + m + " out of 6");
+return false;
+}
+</script>
+</body>
+</html>
